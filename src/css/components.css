@@ -2,6 +2,20 @@
    UI COMPONENTS (COMPONENTS.CSS)
    ========================================================================== */
 
+.icon-library {
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+}
+
+.ui-icon {
+    display: block;
+    width: 1.25em;
+    height: 1.25em;
+    flex: 0 0 auto;
+}
+
 /* 1. BUTTONS */
 .btn {
     display: inline-flex;
@@ -59,12 +73,15 @@
     width: 100%;
 }
 
+.btn-benefit-cta {
+    gap: 8px;
+}
+
 /* 2. THEME TOGGLE BUTTON */
 .theme-toggle {
     background: none;
     border: none;
     cursor: pointer;
-    font-size: 1.35rem;
     padding: 8px;
     border-radius: 50%;
     display: flex;
@@ -75,6 +92,23 @@
     height: 40px;
     background-color: var(--primary-light);
     color: var(--primary);
+}
+
+.theme-toggle-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+}
+
+.theme-icon-moon,
+[data-theme="dark"] .theme-icon-sun {
+    display: none;
+}
+
+[data-theme="dark"] .theme-icon-moon {
+    display: block;
 }
 
 .theme-toggle:hover {
@@ -127,7 +161,12 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 1.2rem;
+    color: var(--primary);
+}
+
+.icon-circle .ui-icon {
+    width: 22px;
+    height: 22px;
 }
 
 .floating-card h4 {
@@ -180,13 +219,45 @@
 }
 
 .modal-icon {
-    font-size: 3.5rem;
+    display: flex;
+    justify-content: center;
+    color: var(--secondary);
     margin-bottom: 24px;
+}
+
+.modal-icon .ui-icon {
+    width: 56px;
+    height: 56px;
+    stroke-width: 1.5;
 }
 
 .modal-card h3 {
     font-size: 1.6rem;
     margin-bottom: 16px;
+}
+
+.live-cam-sidebar h3 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.live-cam-sidebar h3 .ui-icon {
+    width: 20px;
+    height: 20px;
+    color: var(--secondary);
+}
+
+.modal-summary-box strong {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.summary-icon {
+    width: 16px;
+    height: 16px;
+    color: var(--primary);
 }
 
 .modal-card p {
@@ -313,6 +384,12 @@
 .radio-tile-icon {
     font-size: 2rem;
     margin-bottom: 4px;
+}
+
+.radio-tile-icon .ui-icon {
+    width: 34px;
+    height: 34px;
+    color: var(--secondary);
 }
 
 .radio-tile-text {
@@ -656,6 +733,22 @@
     color: #00FF00;
     font-size: 0.85rem;
     letter-spacing: 1px;
+}
+
+.cctv-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.cctv-status-dot {
+    display: block;
+    width: 9px;
+    height: 9px;
+    flex: 0 0 auto;
+    border-radius: 50%;
+    background-color: #FF0000;
+    box-shadow: 0 0 8px #FF0000;
 }
 
 .cctv-overlay-indicator {

@@ -3,13 +3,13 @@
    ========================================================================== */
 export function initTheme() {
     const themeToggle = document.getElementById('theme-toggle');
-    const themeToggleIcon = themeToggle ? themeToggle.querySelector('.theme-toggle-icon') : null;
-    
     const setTheme = (theme) => {
         document.documentElement.setAttribute('data-theme', theme);
         localStorage.setItem('theme', theme);
-        if (themeToggleIcon) {
-            themeToggleIcon.textContent = theme === 'dark' ? '🌙' : '☀️';
+        if (themeToggle) {
+            const darkThemeActive = theme === 'dark';
+            themeToggle.setAttribute('aria-pressed', String(darkThemeActive));
+            themeToggle.setAttribute('aria-label', darkThemeActive ? 'Ativar tema claro' : 'Ativar tema escuro');
         }
     };
 

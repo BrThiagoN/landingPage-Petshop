@@ -7,14 +7,14 @@ export function initLiveCamera() {
     const btnCloseLiveCam = document.getElementById('btn-close-live-cam');
     const btnCamSelects = document.querySelectorAll('.btn-cam-select');
     const liveCamFeed = document.getElementById('live-cam-feed');
-    const cctvTitle = document.getElementById('cctv-title');
+    const cctvTitle = document.getElementById('cctv-title-text');
     const cctvClock = document.getElementById('cctv-clock');
     let cctvInterval = null;
 
     const camMetadata = {
-        recreacao: { title: '🔴 REC-01 [SALÃO DE RECREAÇÃO]', bg: 'recreacao' },
-        banho: { title: '🔴 EST-02 [SALA DE ESTÉTICA & BANHO]', bg: 'banho' },
-        hotel: { title: '🔴 HTL-03 [SUÍTES DO HOTEL]', bg: 'hotel' }
+        recreacao: { title: 'REC-01 [SALÃO DE RECREAÇÃO]', bg: 'recreacao' },
+        banho: { title: 'EST-02 [SALA DE ESTÉTICA & BANHO]', bg: 'banho' },
+        hotel: { title: 'HTL-03 [SUÍTES DO HOTEL]', bg: 'hotel' }
     };
 
     function startCCTVClock() {
